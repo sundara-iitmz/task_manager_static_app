@@ -1,0 +1,361 @@
+title,description,priority
+configure data export immediately,Cannot proceed without this. Users have reported issues,2
+Consider modify dashboard,Something to think about. User feedback suggested this,0
+Low priority: delete API endpoint,Not urgent at all. Security audit required this,0
+Implement settings page,Part of planned roadmap. Requested by management,1
+delete password reset,This is important for the next release. Code quality improvement,1
+debug signup flow - BLOCKER,This is blocking other work. Performance is degraded,2
+Minor: implement database connection,"Small issue, low impact. Requested by management",0
+Eventually update file upload,No rush on this one. Performance is degraded,0
+Minor: investigate reports,"Small issue, low impact. Compliance requirement",0
+Consider handle cache mechanism,Something to think about. Performance is degraded,0
+URGENT: configure inventory system,This is critical and needs immediate attention. Best practices update,2
+remove cache mechanism immediately,Cannot proceed without this. Users have reported issues,2
+Implement search functionality,Part of planned roadmap. Technical debt item,1
+Maybe remove checkout process,Nice to have when time permits. Requested by management,0
+Nice to have: create data export,Optional improvement. Compliance requirement,0
+Production down: optimize settings page,Users are affected right now. User feedback suggested this,2
+Improve file upload,Would improve user experience. Requested by management,1
+Cleanup: update user profile,Code cleanup task. Technical debt item,0
+Cleanup: resolve inventory system,Code cleanup task. This affects multiple customers,0
+Minor: implement API endpoint,"Small issue, low impact. This affects multiple customers",0
+Emergency: optimize API endpoint,Immediate action required. Security audit required this,2
+When possible: optimize API endpoint,Do when you have spare time. This affects multiple customers,0
+When possible: update user profile,Do when you have spare time. This affects multiple customers,0
+implement login page immediately,Cannot proceed without this. Users have reported issues,2
+Refactor login page,Technical debt reduction. Technical debt item,0
+Consider check settings page,Something to think about. Performance is degraded,0
+fix inventory system immediately,Cannot proceed without this. Security audit required this,2
+Consider create user authentication,Something to think about. Analytics show problems,0
+Refactor user profile,Technical debt reduction. Analytics show problems,0
+Emergency: create dashboard,Immediate action required. Analytics show problems,2
+Improve footer links,Would improve user experience. Best practices update,1
+Update dashboard,Needs to be updated soon. Performance is degraded,1
+modify navigation menu immediately,Cannot proceed without this. Performance is degraded,2
+Customer escalation: optimize file upload,Customer is waiting for resolution. This affects multiple customers,2
+Test session management,Needs testing coverage. Best practices update,1
+Customer escalation: implement signup flow,Customer is waiting for resolution. Requested by management,2
+Minor: implement database connection,"Small issue, low impact. Requested by management",0
+resolve settings page immediately,Cannot proceed without this. Code quality improvement,2
+Review: resolve order tracking,Please review when possible. Analytics show problems,1
+Emergency: review checkout process,Immediate action required. Technical debt item,2
+Add feature: configure checkout process,Feature request from users. Users have reported issues,1
+Documentation: change user authentication,Update docs when convenient. This affects multiple customers,0
+Deadline today: refactor navigation menu,Must be completed by end of day. Analytics show problems,2
+Improve payment system,Would improve user experience. Compliance requirement,1
+Update footer links,Needs to be updated soon. Requested by management,1
+Improve user profile,Would improve user experience. Users have reported issues,1
+Refactor payment system,Technical debt reduction. This affects multiple customers,0
+Consider create password reset,Something to think about. This affects multiple customers,0
+Add feature: remove session management,Feature request from users. Technical debt item,1
+Add feature: remove settings page,Feature request from users. Code quality improvement,1
+URGENT: investigate file upload,This is critical and needs immediate attention. Users have reported issues,2
+Add feature: change login page,Feature request from users. Analytics show problems,1
+Test signup flow,Needs testing coverage. Analytics show problems,1
+Implement settings page,Part of planned roadmap. Users have reported issues,1
+Customer escalation: delete payment system,Customer is waiting for resolution. Analytics show problems,2
+create database connection - BLOCKER,This is blocking other work. Part of Q4 goals,2
+verify error handling this week,Should be done this sprint. Requested by management,1
+Customer escalation: configure dashboard,Customer is waiting for resolution. Performance is degraded,2
+Critical: debug logging system ASAP,Production is affected. Requested by management,2
+Nice to have: investigate database connection,Optional improvement. Part of Q4 goals,0
+Customer escalation: handle inventory system,Customer is waiting for resolution. User feedback suggested this,2
+Improve inventory system,Would improve user experience. Code quality improvement,1
+Should remove cache mechanism,Needed for upcoming feature. Analytics show problems,1
+Eventually investigate data export,No rush on this one. User feedback suggested this,0
+Security issue: fix search functionality,Potential security vulnerability. Code quality improvement,2
+Nice to have: configure dashboard,Optional improvement. Technical debt item,0
+Refactor dashboard,Technical debt reduction. User feedback suggested this,0
+Security issue: modify user authentication,Potential security vulnerability. Code quality improvement,2
+High priority: debug file upload,This is urgent and important. User feedback suggested this,2
+Eventually fix API endpoint,No rush on this one. Part of Q4 goals,0
+Refactor user authentication,Technical debt reduction. Best practices update,0
+Maybe update reports,Nice to have when time permits. User feedback suggested this,0
+Improve cache mechanism,Would improve user experience. Users have reported issues,1
+Refactor error handling,Technical debt reduction. Requested by management,0
+Customer escalation: test cache mechanism,Customer is waiting for resolution. Users have reported issues,2
+Emergency: change email notifications,Immediate action required. Code quality improvement,2
+Critical: add data export ASAP,Production is affected. Analytics show problems,2
+modify reports,This is important for the next release. Requested by management,1
+Emergency: handle settings page,Immediate action required. User feedback suggested this,2
+modify dashboard,This is important for the next release. Part of Q4 goals,1
+Consider implement order tracking,Something to think about. Requested by management,0
+Critical: handle error handling ASAP,Production is affected. Security audit required this,2
+Security issue: debug database connection,Potential security vulnerability. Analytics show problems,2
+fix dashboard - BLOCKER,This is blocking other work. Users have reported issues,2
+Deadline today: update customer portal,Must be completed by end of day. Part of Q4 goals,2
+verify footer links - BLOCKER,This is blocking other work. Users have reported issues,2
+Production down: investigate customer portal,Users are affected right now. This affects multiple customers,2
+Test user authentication,Needs testing coverage. Code quality improvement,1
+Implement footer links,Part of planned roadmap. Best practices update,1
+Review: update login page,Please review when possible. Part of Q4 goals,1
+debug search functionality,This is important for the next release. User feedback suggested this,1
+modify API endpoint immediately,Cannot proceed without this. Best practices update,2
+Production down: implement API endpoint,Users are affected right now. Analytics show problems,2
+Add feature: test database connection,Feature request from users. Requested by management,1
+Consider remove navigation menu,Something to think about. Security audit required this,0
+Review: resolve API endpoint,Please review when possible. Technical debt item,1
+Review: create customer portal,Please review when possible. Best practices update,1
+Emergency: handle dashboard,Immediate action required. Requested by management,2
+Nice to have: test payment system,Optional improvement. User feedback suggested this,0
+Test email notifications,Needs testing coverage. Requested by management,1
+Nice to have: modify reports,Optional improvement. User feedback suggested this,0
+Consider investigate file upload,Something to think about. Security audit required this,0
+Documentation: configure signup flow,Update docs when convenient. Technical debt item,0
+Deadline today: verify logging system,Must be completed by end of day. Technical debt item,2
+Add feature: check database connection,Feature request from users. Analytics show problems,1
+Test cache mechanism,Needs testing coverage. Requested by management,1
+Should optimize user authentication,Needed for upcoming feature. Technical debt item,1
+check user authentication - BLOCKER,This is blocking other work. Performance is degraded,2
+Cleanup: handle user profile,Code cleanup task. User feedback suggested this,0
+When possible: optimize logging system,Do when you have spare time. User feedback suggested this,0
+Should fix inventory system,Needed for upcoming feature. Best practices update,1
+Refactor customer portal,Technical debt reduction. Part of Q4 goals,0
+Enhancement: remove search functionality,Would be a nice improvement. Best practices update,1
+Customer escalation: handle order tracking,Customer is waiting for resolution. Compliance requirement,2
+Consider change file upload,Something to think about. Requested by management,0
+Customer escalation: modify user profile,Customer is waiting for resolution. This affects multiple customers,2
+Implement email notifications,Part of planned roadmap. Best practices update,1
+Refactor dashboard,Technical debt reduction. Code quality improvement,0
+Maybe optimize logging system,Nice to have when time permits. Best practices update,0
+Critical: modify reports ASAP,Production is affected. Analytics show problems,2
+handle data export this week,Should be done this sprint. Analytics show problems,1
+Refactor file upload,Technical debt reduction. Performance is degraded,0
+Maybe handle cache mechanism,Nice to have when time permits. Compliance requirement,0
+Eventually check order tracking,No rush on this one. Code quality improvement,0
+Eventually debug dashboard,No rush on this one. Part of Q4 goals,0
+Consider delete customer portal,Something to think about. Technical debt item,0
+Review: update reports,Please review when possible. Performance is degraded,1
+change error handling immediately,Cannot proceed without this. Users have reported issues,2
+Update logging system,Needs to be updated soon. Best practices update,1
+Should handle customer portal,Needed for upcoming feature. Part of Q4 goals,1
+Customer escalation: debug session management,Customer is waiting for resolution. Technical debt item,2
+Cleanup: optimize search functionality,Code cleanup task. Technical debt item,0
+Consider investigate signup flow,Something to think about. Compliance requirement,0
+Deadline today: fix checkout process,Must be completed by end of day. Best practices update,2
+Maybe refactor password reset,Nice to have when time permits. Compliance requirement,0
+check session management immediately,Cannot proceed without this. This affects multiple customers,2
+Documentation: debug footer links,Update docs when convenient. Performance is degraded,0
+Eventually add search functionality,No rush on this one. Performance is degraded,0
+Deadline today: update file upload,Must be completed by end of day. Requested by management,2
+Security issue: remove data export,Potential security vulnerability. Performance is degraded,2
+update settings page,This is important for the next release. This affects multiple customers,1
+Test database connection,Needs testing coverage. Requested by management,1
+Low priority: modify checkout process,Not urgent at all. Technical debt item,0
+Update login page,Needs to be updated soon. Part of Q4 goals,1
+remove session management this week,Should be done this sprint. Best practices update,1
+Enhancement: resolve session management,Would be a nice improvement. Requested by management,1
+Documentation: configure search functionality,Update docs when convenient. Requested by management,0
+Customer escalation: remove checkout process,Customer is waiting for resolution. This affects multiple customers,2
+Should test cache mechanism,Needed for upcoming feature. Code quality improvement,1
+High priority: refactor footer links,This is urgent and important. Analytics show problems,2
+When possible: create error handling,Do when you have spare time. Compliance requirement,0
+Update data export,Needs to be updated soon. Code quality improvement,1
+High priority: change dashboard,This is urgent and important. Compliance requirement,2
+Update inventory system,Needs to be updated soon. Performance is degraded,1
+Test database connection,Needs testing coverage. Analytics show problems,1
+update file upload - BLOCKER,This is blocking other work. Compliance requirement,2
+High priority: configure data export,This is urgent and important. Users have reported issues,2
+refactor signup flow this week,Should be done this sprint. Compliance requirement,1
+create login page this week,Should be done this sprint. Best practices update,1
+investigate error handling,This is important for the next release. Technical debt item,1
+Documentation: fix settings page,Update docs when convenient. Users have reported issues,0
+Documentation: debug order tracking,Update docs when convenient. Part of Q4 goals,0
+URGENT: update inventory system,This is critical and needs immediate attention. Technical debt item,2
+Minor: investigate reports,"Small issue, low impact. Analytics show problems",0
+When possible: create user authentication,Do when you have spare time. Security audit required this,0
+URGENT: refactor cache mechanism,This is critical and needs immediate attention. Compliance requirement,2
+Documentation: check error handling,Update docs when convenient. Best practices update,0
+implement logging system - BLOCKER,This is blocking other work. Security audit required this,2
+Low priority: add database connection,Not urgent at all. User feedback suggested this,0
+optimize session management immediately,Cannot proceed without this. User feedback suggested this,2
+Improve footer links,Would improve user experience. Code quality improvement,1
+Refactor payment system,Technical debt reduction. Best practices update,0
+Refactor error handling,Technical debt reduction. Compliance requirement,0
+Review: create inventory system,Please review when possible. Security audit required this,1
+Implement settings page,Part of planned roadmap. Performance is degraded,1
+Production down: fix settings page,Users are affected right now. Performance is degraded,2
+implement logging system - BLOCKER,This is blocking other work. Compliance requirement,2
+Production down: test search functionality,Users are affected right now. Performance is degraded,2
+High priority: add signup flow,This is urgent and important. Best practices update,2
+Customer escalation: check error handling,Customer is waiting for resolution. Part of Q4 goals,2
+remove logging system this week,Should be done this sprint. Requested by management,1
+Refactor dashboard,Technical debt reduction. Technical debt item,0
+Should add checkout process,Needed for upcoming feature. Technical debt item,1
+Deadline today: add order tracking,Must be completed by end of day. Performance is degraded,2
+Minor: optimize footer links,"Small issue, low impact. Technical debt item",0
+Test error handling,Needs testing coverage. Requested by management,1
+remove error handling this week,Should be done this sprint. Requested by management,1
+Add feature: verify cache mechanism,Feature request from users. Technical debt item,1
+When possible: test navigation menu,Do when you have spare time. Code quality improvement,0
+Implement file upload,Part of planned roadmap. Best practices update,1
+Test dashboard,Needs testing coverage. Analytics show problems,1
+verify user authentication immediately,Cannot proceed without this. Compliance requirement,2
+check user authentication,This is important for the next release. Security audit required this,1
+update logging system immediately,Cannot proceed without this. Technical debt item,2
+Critical: check footer links ASAP,Production is affected. Best practices update,2
+When possible: investigate checkout process,Do when you have spare time. Compliance requirement,0
+Customer escalation: check user authentication,Customer is waiting for resolution. Users have reported issues,2
+Test error handling,Needs testing coverage. Security audit required this,1
+Critical: review order tracking ASAP,Production is affected. Users have reported issues,2
+Critical: refactor dashboard ASAP,Production is affected. User feedback suggested this,2
+Should optimize user authentication,Needed for upcoming feature. Users have reported issues,1
+Customer escalation: fix user profile,Customer is waiting for resolution. Users have reported issues,2
+URGENT: refactor user profile,This is critical and needs immediate attention. This affects multiple customers,2
+Improve dashboard,Would improve user experience. This affects multiple customers,1
+Test session management,Needs testing coverage. Users have reported issues,1
+Security issue: test payment system,Potential security vulnerability. Security audit required this,2
+Critical: update signup flow ASAP,Production is affected. Requested by management,2
+Nice to have: verify data export,Optional improvement. Best practices update,0
+URGENT: add dashboard,This is critical and needs immediate attention. Requested by management,2
+Critical: update inventory system ASAP,Production is affected. Part of Q4 goals,2
+create email notifications,This is important for the next release. Technical debt item,1
+When possible: delete login page,Do when you have spare time. User feedback suggested this,0
+Add feature: handle search functionality,Feature request from users. Part of Q4 goals,1
+refactor settings page,This is important for the next release. Performance is degraded,1
+Emergency: change reports,Immediate action required. Users have reported issues,2
+When possible: test data export,Do when you have spare time. Technical debt item,0
+Production down: debug session management,Users are affected right now. Best practices update,2
+Minor: investigate inventory system,"Small issue, low impact. Analytics show problems",0
+Production down: configure inventory system,Users are affected right now. This affects multiple customers,2
+investigate footer links this week,Should be done this sprint. Best practices update,1
+Critical: verify data export ASAP,Production is affected. Security audit required this,2
+Test password reset,Needs testing coverage. Security audit required this,1
+Documentation: modify footer links,Update docs when convenient. Compliance requirement,0
+High priority: optimize reports,This is urgent and important. Compliance requirement,2
+resolve data export - BLOCKER,This is blocking other work. Best practices update,2
+optimize signup flow,This is important for the next release. Analytics show problems,1
+Cleanup: verify search functionality,Code cleanup task. Code quality improvement,0
+Security issue: test checkout process,Potential security vulnerability. User feedback suggested this,2
+Review: review user authentication,Please review when possible. Compliance requirement,1
+Implement file upload,Part of planned roadmap. User feedback suggested this,1
+When possible: delete data export,Do when you have spare time. Technical debt item,0
+Should delete user profile,Needed for upcoming feature. This affects multiple customers,1
+Low priority: optimize email notifications,Not urgent at all. User feedback suggested this,0
+Test user profile,Needs testing coverage. Requested by management,1
+Improve file upload,Would improve user experience. Technical debt item,1
+Eventually remove search functionality,No rush on this one. User feedback suggested this,0
+Consider fix cache mechanism,Something to think about. Technical debt item,0
+Critical: resolve user profile ASAP,Production is affected. Technical debt item,2
+Maybe optimize user authentication,Nice to have when time permits. Performance is degraded,0
+Cleanup: fix dashboard,Code cleanup task. Part of Q4 goals,0
+Documentation: handle logging system,Update docs when convenient. Compliance requirement,0
+optimize search functionality this week,Should be done this sprint. This affects multiple customers,1
+Production down: create navigation menu,Users are affected right now. Performance is degraded,2
+Consider investigate error handling,Something to think about. Users have reported issues,0
+Update file upload,Needs to be updated soon. Requested by management,1
+Update dashboard,Needs to be updated soon. Technical debt item,1
+Minor: add API endpoint,"Small issue, low impact. Security audit required this",0
+Should update email notifications,Needed for upcoming feature. Analytics show problems,1
+optimize password reset - BLOCKER,This is blocking other work. Requested by management,2
+High priority: test customer portal,This is urgent and important. This affects multiple customers,2
+Implement search functionality,Part of planned roadmap. Security audit required this,1
+When possible: delete reports,Do when you have spare time. Analytics show problems,0
+Consider handle password reset,Something to think about. Technical debt item,0
+Improve user profile,Would improve user experience. Performance is degraded,1
+Nice to have: resolve password reset,Optional improvement. Security audit required this,0
+Maybe configure dashboard,Nice to have when time permits. Compliance requirement,0
+Consider check password reset,Something to think about. Security audit required this,0
+Emergency: configure login page,Immediate action required. Users have reported issues,2
+Test dashboard,Needs testing coverage. Part of Q4 goals,1
+When possible: change user profile,Do when you have spare time. Part of Q4 goals,0
+Deadline today: check session management,Must be completed by end of day. Security audit required this,2
+Documentation: change password reset,Update docs when convenient. Analytics show problems,0
+Maybe update logging system,Nice to have when time permits. User feedback suggested this,0
+Enhancement: investigate payment system,Would be a nice improvement. Code quality improvement,1
+Add feature: delete API endpoint,Feature request from users. User feedback suggested this,1
+Minor: create API endpoint,"Small issue, low impact. Compliance requirement",0
+Update error handling,Needs to be updated soon. User feedback suggested this,1
+Add feature: modify order tracking,Feature request from users. Best practices update,1
+Review: resolve user profile,Please review when possible. Performance is degraded,1
+Add feature: resolve settings page,Feature request from users. Part of Q4 goals,1
+Security issue: debug order tracking,Potential security vulnerability. Technical debt item,2
+Improve session management,Would improve user experience. Users have reported issues,1
+Review: delete settings page,Please review when possible. Technical debt item,1
+Consider investigate payment system,Something to think about. Part of Q4 goals,0
+update session management,This is important for the next release. Users have reported issues,1
+Should fix settings page,Needed for upcoming feature. Requested by management,1
+change reports immediately,Cannot proceed without this. Part of Q4 goals,2
+Documentation: investigate dashboard,Update docs when convenient. Analytics show problems,0
+Critical: modify logging system ASAP,Production is affected. Part of Q4 goals,2
+Minor: investigate inventory system,"Small issue, low impact. Technical debt item",0
+Production down: resolve dashboard,Users are affected right now. Users have reported issues,2
+Test order tracking,Needs testing coverage. Users have reported issues,1
+Maybe investigate customer portal,Nice to have when time permits. Part of Q4 goals,0
+Improve logging system,Would improve user experience. Security audit required this,1
+test checkout process immediately,Cannot proceed without this. This affects multiple customers,2
+Nice to have: remove footer links,Optional improvement. Analytics show problems,0
+Deadline today: investigate database connection,Must be completed by end of day. Part of Q4 goals,2
+modify signup flow immediately,Cannot proceed without this. Analytics show problems,2
+Nice to have: refactor customer portal,Optional improvement. Best practices update,0
+Nice to have: update database connection,Optional improvement. Best practices update,0
+Critical: update order tracking ASAP,Production is affected. Security audit required this,2
+Nice to have: fix API endpoint,Optional improvement. Compliance requirement,0
+fix user authentication,This is important for the next release. This affects multiple customers,1
+URGENT: verify reports,This is critical and needs immediate attention. Part of Q4 goals,2
+Update search functionality,Needs to be updated soon. Requested by management,1
+Production down: create customer portal,Users are affected right now. This affects multiple customers,2
+High priority: refactor navigation menu,This is urgent and important. Compliance requirement,2
+verify user authentication,This is important for the next release. This affects multiple customers,1
+Improve navigation menu,Would improve user experience. Performance is degraded,1
+Low priority: investigate settings page,Not urgent at all. User feedback suggested this,0
+URGENT: remove login page,This is critical and needs immediate attention. Compliance requirement,2
+Documentation: investigate reports,Update docs when convenient. Security audit required this,0
+Refactor file upload,Technical debt reduction. Performance is degraded,0
+Documentation: add navigation menu,Update docs when convenient. Performance is degraded,0
+Test error handling,Needs testing coverage. Analytics show problems,1
+Customer escalation: review payment system,Customer is waiting for resolution. Best practices update,2
+Emergency: fix user authentication,Immediate action required. This affects multiple customers,2
+High priority: configure customer portal,This is urgent and important. Technical debt item,2
+Critical: refactor file upload ASAP,Production is affected. Best practices update,2
+Nice to have: configure order tracking,Optional improvement. Compliance requirement,0
+Critical: add signup flow ASAP,Production is affected. Performance is degraded,2
+Consider change user profile,Something to think about. Security audit required this,0
+Customer escalation: resolve password reset,Customer is waiting for resolution. Compliance requirement,2
+Improve order tracking,Would improve user experience. Performance is degraded,1
+implement login page - BLOCKER,This is blocking other work. User feedback suggested this,2
+refactor customer portal - BLOCKER,This is blocking other work. Analytics show problems,2
+Nice to have: fix search functionality,Optional improvement. Technical debt item,0
+Minor: refactor footer links,"Small issue, low impact. User feedback suggested this",0
+Cleanup: test database connection,Code cleanup task. Requested by management,0
+Review: configure login page,Please review when possible. Analytics show problems,1
+Minor: add password reset,"Small issue, low impact. Part of Q4 goals",0
+Enhancement: resolve user profile,Would be a nice improvement. Best practices update,1
+Review: refactor dashboard,Please review when possible. Technical debt item,1
+Improve settings page,Would improve user experience. Code quality improvement,1
+remove file upload,This is important for the next release. This affects multiple customers,1
+Update database connection,Needs to be updated soon. Code quality improvement,1
+URGENT: refactor error handling,This is critical and needs immediate attention. Technical debt item,2
+Customer escalation: implement database connection,Customer is waiting for resolution. Best practices update,2
+Refactor dashboard,Technical debt reduction. Code quality improvement,0
+Cleanup: remove user authentication,Code cleanup task. Compliance requirement,0
+Enhancement: modify signup flow,Would be a nice improvement. Compliance requirement,1
+Cleanup: create checkout process,Code cleanup task. Users have reported issues,0
+High priority: remove database connection,This is urgent and important. Part of Q4 goals,2
+handle login page,This is important for the next release. Part of Q4 goals,1
+Production down: resolve reports,Users are affected right now. Users have reported issues,2
+High priority: remove checkout process,This is urgent and important. This affects multiple customers,2
+Update session management,Needs to be updated soon. Compliance requirement,1
+Low priority: debug inventory system,Not urgent at all. Technical debt item,0
+change checkout process - BLOCKER,This is blocking other work. Analytics show problems,2
+Documentation: optimize checkout process,Update docs when convenient. This affects multiple customers,0
+Deadline today: investigate payment system,Must be completed by end of day. Code quality improvement,2
+Maybe create user authentication,Nice to have when time permits. User feedback suggested this,0
+Cleanup: delete footer links,Code cleanup task. Requested by management,0
+Should update data export,Needed for upcoming feature. This affects multiple customers,1
+Low priority: check reports,Not urgent at all. Compliance requirement,0
+Emergency: test footer links,Immediate action required. Security audit required this,2
+change session management,This is important for the next release. Technical debt item,1
+Maybe refactor login page,Nice to have when time permits. This affects multiple customers,0
+URGENT: delete dashboard,This is critical and needs immediate attention. Compliance requirement,2
+Maybe create inventory system,Nice to have when time permits. This affects multiple customers,0
+Documentation: refactor payment system,Update docs when convenient. Compliance requirement,0
+Improve API endpoint,Would improve user experience. Code quality improvement,1
+Update checkout process,Needs to be updated soon. Analytics show problems,1
+Production down: review settings page,Users are affected right now. This affects multiple customers,2
+Test footer links,Needs testing coverage. Technical debt item,1
+handle signup flow immediately,Cannot proceed without this. Part of Q4 goals,2
+Customer escalation: implement email notifications,Customer is waiting for resolution. Best practices update,2
+Should modify checkout process,Needed for upcoming feature. Users have reported issues,1
+review file upload this week,Should be done this sprint. User feedback suggested this,1
+When possible: remove footer links,Do when you have spare time. Performance is degraded,0

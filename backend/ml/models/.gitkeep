@@ -1,0 +1,2 @@
+# This directory stores trained ML models
+# Files: priority_model.joblib, tfidf_vectorizer.joblib
