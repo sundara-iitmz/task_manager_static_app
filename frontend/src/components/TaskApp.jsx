@@ -9,7 +9,7 @@ import Notification from './Notification';
 import '../styles/index.css';
 
 export default function TaskApp() {
-    const { tasks, loading, backendAvailable, addTask, toggleTask, updateTask, deleteTask } = useTasks();
+    const { tasks, loading, backendAvailable, addTask, toggleTask, updateTask, deleteTask, setPriority } = useTasks();
     const [currentFilter, setCurrentFilter] = useState('all');
     const [editingId, setEditingId] = useState(null);
     const [notification, setNotification] = useState(null);
@@ -63,6 +63,15 @@ export default function TaskApp() {
         }
     };
 
+    const handleSetPriority = async (id, priority) => {
+        try {
+            await setPriority(id, priority);
+            showNotification(`Priority ${priority ? 'set to ' + priority : 'reset to auto'}`, 'success');
+        } catch (err) {
+            showNotification(err.message, 'error');
+        }
+    };
+
     if (loading) {
         return <div className="container"><h1>Loading...</h1></div>;
     }
@@ -82,6 +91,7 @@ export default function TaskApp() {
                 onUpdateTask={handleUpdateTask}
                 onDeleteTask={handleDeleteTask}
                 onCancelEdit={() => setEditingId(null)}
+                onSetPriority={handleSetPriority}
             />
 
             <TaskStats tasks={tasks} />

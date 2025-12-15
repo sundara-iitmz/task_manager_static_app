@@ -5,6 +5,8 @@
 volumes:
   mysql-volume:
     name: mysql_data
+  ml-models:
+    name: ml_models_data
 
 # ----------------------------------------------------------------------------------------------------------------------
 # NETWORKS
@@ -24,7 +26,7 @@ services:
     container_name: mysql_db
     restart: unless-stopped
     ports:
-      - "3308:3306"
+      - "3309:3306"
     networks:
       - dt2-network
     environment:
@@ -38,4 +40,49 @@ services:
         target: /var/lib/mysql
     cap_add:
       - SYS_NICE
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # --------------------------------------------------------------------------------------------------------------------
+  # BACKEND SERVICE (Flask + ML)
+  # --------------------------------------------------------------------------------------------------------------------
+  backend:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile
+    container_name: task_backend
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    networks:
+      - dt2-network
+    environment:
+      DATABASE_URL: mysql+pymysql://root:passw0rd@mysql:3306/app_db?charset=utf8mb4
+      FLASK_ENV: development
+    volumes:
+      - ml-models:/app/ml/models
+    depends_on:
+      mysql:
+        condition: service_healthy
+
+  # --------------------------------------------------------------------------------------------------------------------
+  # FRONTEND SERVICE (React + Vite)
+  # --------------------------------------------------------------------------------------------------------------------
+  frontend:
+    build:
+      context: ../frontend
+      dockerfile: Dockerfile
+    container_name: task_frontend
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    networks:
+      - dt2-network
+    environment:
+      VITE_API_URL: http://backend:5000
+    depends_on:
+      - backend
 

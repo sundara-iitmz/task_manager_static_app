@@ -16,6 +16,12 @@ RUN pip install --no-cache-dir -r requirements.txt
 # Copy application files
 COPY . .
 
+# Create ML models directory
+RUN mkdir -p /app/ml/models
+
+# Generate training data and train the ML model during build
+RUN python -m ml.data.generate_data && python -m ml.train
+
 # Expose port
 EXPOSE 5000
 

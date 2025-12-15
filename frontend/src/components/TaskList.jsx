@@ -7,7 +7,8 @@ export default function TaskList({
     onEditTask,
     onUpdateTask,
     onDeleteTask,
-    onCancelEdit
+    onCancelEdit,
+    onSetPriority
 }) {
     return (
         <ul className="task-list">
@@ -21,6 +22,7 @@ export default function TaskList({
                     onUpdateTask={onUpdateTask}
                     onDeleteTask={onDeleteTask}
                     onCancelEdit={onCancelEdit}
+                    onSetPriority={onSetPriority}
                 />
             ))}
         </ul>

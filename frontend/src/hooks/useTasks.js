@@ -142,6 +142,24 @@ export function useTasks() {
         }
     };
 
+    const setPriority = async (id, priority) => {
+        const updatedTasks = tasks.map(t =>
+            t.id === id ? { ...t, priority: priority } : t
+        );
+
+        try {
+            if (backendAvailable) {
+                await updateTaskAPI(id, { priority: priority });
+            } else {
+                saveTasks(updatedTasks);
+            }
+            setTasks(updatedTasks);
+        } catch (err) {
+            setError(err.message);
+            throw err;
+        }
+    };
+
     return {
         tasks,
         loading,
@@ -150,6 +168,7 @@ export function useTasks() {
         addTask,
         toggleTask,
         updateTask,
-        deleteTask
+        deleteTask,
+        setPriority
     };
 }

@@ -86,13 +86,10 @@
     • .dockerignore (2x)
 
   Documentation:
-    • QUICK_DEPLOY.md            ← Read this first!
     • DOCKER_SETUP.md
-    • DEPLOYMENT.md
     • DOCKER_SUMMARY.txt
     • DOCKER_INDEX.md
     • FILES_CREATED.md
-    • DEPLOYMENT_CHECKLIST.md
 
 
 🚀 QUICK START (3 STEPS):
@@ -159,14 +156,8 @@
 📚 FULL DOCUMENTATION:
 ═══════════════════════════════════════════════════════════════════════════
 
-  QUICK_DEPLOY.md
-    → TL;DR deployment guide (2 min read)
-
   DOCKER_SETUP.md
     → Comprehensive guide with examples (15 min read)
-
-  DEPLOYMENT.md
-    → Commands reference and deployment checklist
 
   DOCKER_SUMMARY.txt
     → Executive summary of all changes
@@ -176,10 +167,6 @@
 
   FILES_CREATED.md
     → Inventory of all files created/modified
-
-  DEPLOYMENT_CHECKLIST.md
-    → Pre and post-deployment verification
-
 
 🎉 YOU'RE READY!
 ═══════════════════════════════════════════════════════════════════════════
@@ -195,8 +182,8 @@
 
 ═══════════════════════════════════════════════════════════════════════════
 
-Questions? Check QUICK_DEPLOY.md or DOCKER_SETUP.md for more details.
+Questions? DOCKER_SETUP.md for more details.
 
-Good luck! 🚀
+Good luck!
 
 ═══════════════════════════════════════════════════════════════════════════

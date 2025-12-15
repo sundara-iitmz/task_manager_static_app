@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import PriorityBadge from './PriorityBadge';
 
 export default function TaskItem({
     task,
@@ -7,7 +8,8 @@ export default function TaskItem({
     onEditTask,
     onUpdateTask,
     onDeleteTask,
-    onCancelEdit
+    onCancelEdit,
+    onSetPriority
 }) {
     const [editText, setEditText] = useState(task.text);
 
@@ -51,6 +53,10 @@ export default function TaskItem({
         );
     }
 
+    // Determine which priority to display (user-set takes precedence)
+    const displayPriority = task.priority || task.predictedPriority;
+    const isPredicted = !task.priority && !!task.predictedPriority;
+
     return (
         <li className="task-item">
             <input
@@ -61,6 +67,29 @@ export default function TaskItem({
             <span className={task.completed ? 'completed' : ''}>
                 {task.text}
             </span>
+
+            {/* Priority Badge */}
+            <PriorityBadge
+                priority={displayPriority}
+                confidence={task.priorityConfidence}
+                isPredicted={isPredicted}
+            />
+
+            {/* Priority Selector */}
+            {onSetPriority && (
+                <select
+                    className="priority-select"
+                    value={task.priority || ''}
+                    onChange={(e) => onSetPriority(task.id, e.target.value || null)}
+                    title="Override ML prediction"
+                >
+                    <option value="">Auto (ML)</option>
+                    <option value="Low">Low</option>
+                    <option value="Medium">Medium</option>
+                    <option value="High">High</option>
+                </select>
+            )}
+
             <button
                 className="edit-btn"
                 onClick={() => {

@@ -112,6 +112,9 @@ export function convertBackendTask(backendTask) {
         description: backendTask.description || '',
         completed: backendTask.status === 'completed',
         status: backendTask.status,
+        priority: backendTask.priority,
+        predictedPriority: backendTask.predicted_priority,
+        priorityConfidence: backendTask.priority_confidence,
         createdAt: backendTask.created_at,
         updatedAt: backendTask.updated_at
     };
@@ -127,5 +130,50 @@ export async function checkBackendAvailability() {
     } catch (error) {
         console.warn('Backend not available:', error);
         return false;
+    }
+}
+
+// ==================== ML PREDICTION API ====================
+
+/**
+ * POST - Predict priority for task text
+ */
+export async function predictPriority(title, description = '') {
+    try {
+        const response = await apiRequest('/predict-priority', 'POST', {
+            title: title,
+            description: description
+        });
+        return response;
+    } catch (error) {
+        console.error('Failed to predict priority:', error);
+        throw error;
+    }
+}
+
+/**
+ * POST - Predict and optionally save priority for existing task
+ */
+export async function predictTaskPriority(taskId, save = false) {
+    try {
+        const endpoint = `/tasks/${taskId}/predict${save ? '?save=true' : ''}`;
+        const response = await apiRequest(endpoint, 'POST');
+        return response;
+    } catch (error) {
+        console.error('Failed to predict task priority:', error);
+        throw error;
+    }
+}
+
+/**
+ * GET - Check ML model status
+ */
+export async function checkMLStatus() {
+    try {
+        const response = await apiRequest('/ml/status');
+        return response;
+    } catch (error) {
+        console.warn('ML status check failed:', error);
+        return { model_loaded: false };
     }
 }

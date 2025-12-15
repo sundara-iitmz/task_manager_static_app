@@ -280,3 +280,58 @@ h1 {
         opacity: 1;
     }
 }
+
+/* ==================== Priority Badge Styles ==================== */
+
+.priority-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.priority-high {
+    background: #fee2e2;
+    color: #dc2626;
+    border: 1px solid #fca5a5;
+}
+
+.priority-medium {
+    background: #fef3c7;
+    color: #d97706;
+    border: 1px solid #fcd34d;
+}
+
+.priority-low {
+    background: #d1fae5;
+    color: #059669;
+    border: 1px solid #6ee7b7;
+}
+
+.ml-indicator {
+    background: #667eea;
+    color: white;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-size: 9px;
+    margin-left: 2px;
+}
+
+.priority-select {
+    padding: 4px 8px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+    background: white;
+}
+
+.priority-select:focus {
+    outline: none;
+    border-color: #667eea;
+}
